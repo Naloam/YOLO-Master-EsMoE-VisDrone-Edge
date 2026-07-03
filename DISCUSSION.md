@@ -1,7 +1,7 @@
 # 【犀牛鸟】YOLO-Master-EsMoE 垂类模型边缘端推理加速与一致性验证（VisDrone · ONNX+MNN+NCNN · Linux+Windows）
 
 > 腾讯犀牛鸟开源活动 · [Tencent/YOLO-Master#51](https://github.com/Tencent/YOLO-Master/issues/51)（中高难度·推理加速专项）
-> 部署仓库：`<填你的 repo 链接>`
+> 部署仓库：`https://github.com/Naloam/YOLO-Master-EsMoE-VisDrone-Edge`
 
 ## 一、任务与整体结论
 
