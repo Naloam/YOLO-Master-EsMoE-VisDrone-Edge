@@ -1,0 +1,27 @@
+# build artifacts
+cpp/build/
+cpp/build-cross/
+cpp/third_party/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# large model / dataset artifacts (use GitHub Release assets instead)
+weights/
+exports/*.onnx
+exports/*.mnn
+exports/*_ncnn_model/
+exports/*.bin
+exports/*.param
+datasets/
+runs/
+results/
+*.pt
+*.onnx
+*.mnn
+*.ncnn.bin
+
+# misc
+*.log
+.DS_Store
